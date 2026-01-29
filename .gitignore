@@ -1,0 +1,27 @@
+# .env files - never commit secrets!
+.env
+.env.*
+!.env.example
+
+# Data directory
+data/
+
+# TLS certificates
+certs/
+
+# Binary outputs
+bin/
+*.exe
+
+# Go
+go.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+# Secrets Manager CLI Configuration
+# Location: 
+#   Windows: %APPDATA%\secrets-manager\config.yaml
+#   macOS: ~/Library/Application Support/secrets-manager/config.yaml
+#   Linux: ~/.config/secrets-manager/config.yaml
+
+server:
+  # URL of your secrets server
+  url: "https://secrets.example.com:8443"
+  
+  # Set to true for self-signed certificates (development only!)
+  insecure_skip_verify: false
+
+defaults:
+  # Default project to use when not specified
+  project: ""
